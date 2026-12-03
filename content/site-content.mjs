@@ -789,6 +789,15 @@ const siteContent = {
           "extraClasses": [
             "play-on-demand"
           ]
+        },
+        {
+          "type": "embed",
+          "heading": "Omri Cohen’s livestream",
+          "text": "Omri Cohen featured Phona in a YouTube livestream.",
+          "embedSrc": "https://www.youtube.com/embed/2A5YPnYS_m0",
+          "embedTitle": "Live Stream || Phona Vocal Synthesizer Module",
+          "headerLinkHref": "https://www.youtube.com/watch?v=2A5YPnYS_m0",
+          "headerLinkLabel": "Watch on YouTube"
         }
       ]
     },
