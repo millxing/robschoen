@@ -618,7 +618,8 @@ ${header}${intro}        ${media}
     : "";
 
   const title = escapeHtml(block.embedTitle || block.heading || "Embedded content");
-  const iframe = `<iframe src="${escapeHtml(block.embedSrc)}" title="${title}" loading="lazy"${allow} allowfullscreen></iframe>`;
+  const referrerPolicy = youtube ? ' referrerpolicy="strict-origin-when-cross-origin"' : "";
+  const iframe = `<iframe src="${escapeHtml(block.embedSrc)}" title="${title}" loading="lazy"${referrerPolicy}${allow} allowfullscreen></iframe>`;
   if (!spotify && !youtube) {
     // Interactive apps load on request so they don't reserve a large blank area while loading.
     return `      <section class="${sectionClasses(block)}">
