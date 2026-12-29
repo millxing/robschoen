@@ -1,0 +1,21 @@
+Keyboard 9 matches pluck 10 one octave apart, 7 attacks
+Keyboard 10 matches pluck 11 one octave apart, 6 attacks
+Keyboard 17 matches pluck 18 one octave apart, 7 attacks
+Keyboard 18 matches pluck 19 one octave apart, 6 attacks
+Keyboard 41 matches pluck 42 one octave apart, 7 attacks
+Keyboard 42 matches pluck 43 one octave apart, 6 attacks
+Keyboard 81 matches pluck 82 one octave apart, 7 attacks
+Keyboard 82 matches pluck 83 one octave apart, 6 attacks
+Keyboard 89 matches pluck 90 one octave apart, 7 attacks
+Keyboard 90 matches pluck 91 one octave apart, 6 attacks
+Keyboard 74 matches pluck 73 one octave apart, 7 attacks
+Keyboard 76 matches pluck 75 one octave apart, 7 attacks
+Keyboard 78 matches pluck 77 one octave apart, 7 attacks
+Keyboard 80 matches pluck 79 one octave apart, 5 attacks
+Confirmed SLEW before TIDE VCA Main
+Confirmed SLEW before TIDE VCA  - Diagnostics
+Bar 33 quarter note second differences within 1 ms, median/peak [0.001242 0.008917] max time 69.539
+Bar 65 quarter note second differences within 1 ms, median/peak [0.001047 0.003111] max time 129.063
+After You.wav longest identical frame run 1
+After You.mp3 longest identical frame run 0
+Rack performance.wav longest identical frame run 1

@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Source notes · Entangled Particles</title>
+<link rel="stylesheet" href="guide.css">
+
+</head>
+<body>
+<nav><a href="./">← After You</a><span>Listening guide</span></nav>
+<main><h1 id="after-you--source-notes">After You · Source notes</h1>
+<p>For normal playback, open the main patch in Patch. Keep the score and Placard file beside it. The instruments use ten individual WAV files in Assets. The music plays from Songz, including the string answers and hand movements. The recordings are listening copies.</p>
+<h2 id="editing-the-exchange">Editing the exchange</h2>
+<p>In the score, lead and reply are separate note lanes. Their first full exchange starts in Ask. To change the two bars everywhere in the generator, edit call in duet.py. The function loop raises those notes by one octave. In Ahead, edit runs for bars 74, 76, 78 and 80 in arrange.py. Each hexadecimal digit selects a note from scale, a hyphen holds and a period rests. The pluck plays that material one bar early. The cut, edge, contour, fall, secondmix, tail and thirdmix lanes drive the seven mapped Model V parameters. For a manual take, unmap the knob you want to play first.</p>
+<h2 id="reproduction-notes">Reproduction notes</h2>
+<p>Run from the Racks project directory with PYTHONPATH=tools/rack-mcp and python3 -B. The parent folder sets the song title. Use a separate working copy and protect the original files. The build and recording scripts refer to this particular Rack session, template and local installation. They refuse to overwrite existing recordings. The live session helper accepts a saved, stopped starting patch named Pass It On or newblankMCP and this project's own work copies. Check your current patch and audio device before a rebuild. Restore the starting patch after recording.</p>
+<ol type="1">
+<li>kit.py and palette.py synthesize the one-shots once. The melody and drum grid use no random seeds. The noise seeds are 90655 and 126.</li>
+<li>duet.py creates the eight-bar Bench score for the pair of rack.py tests. Arguments were Bench FM and Bench "FM Edit" edit. edit_test.py compares them. The second kick was removed in the work folder only.</li>
+<li>arrange.py generates and validates the full score and captions. Copy the score to the diagnostic filename and run tools/score/score view on the main score. Copy the identical HTML file to the diagnostic name.</li>
+<li>instrument.py defines the signal paths. rack.py and live.py work through RackMCP in the running window. Set RACK_WINDOW to the current Rack window number for screenshots. perform.py "Rack performance" verifies both layouts, captures the take and checks slide voltages. copyout collects the patches, scores, views and captions.</li>
+<li>publish.py "Rack performance" checks kick timing against the short test, trims the recorder lead-in and makes listening copies. audit.py, playback.py and report.py check the saved files, audio and controller movement. Analysis contains their results. The Probe meter readings sample brief windows. Use the continuous stereo recording for timing and peak measurements.</li>
+</ol>
+</main>
+<footer><a href="#top">Back to top ↑</a></footer>
+</body>
+</html>

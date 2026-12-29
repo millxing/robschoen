@@ -1,0 +1,85 @@
+After You seven Model V maps, captions centered, transport and seed shifts clear
+After You - Diagnostics seven Model V maps, captions centered, transport and seed shifts clear
+cut range 0.202 0.593
+edge range 0.18 0.48
+contour range 0.25 0.62
+fall range 0.11 0.31
+secondmix range 0.19 0.94
+tail range 0.09 0.24
+thirdmix range 0.17 0.72
+Probe coverage by tap. Time in seconds. Gaps measure polling interval, not audio loss.
+0 241 windows, max time between reads 0.821 peak V 10.0
+1 252 windows, max time between reads 0.917 peak V 4.012551
+2 252 windows, max time between reads 0.916 peak V 3.66662
+3 252 windows, max time between reads 0.917 peak V 2.5
+4 40 windows, max time between reads 4.641 peak V 4.898071
+5 40 windows, max time between reads 4.642 peak V 4.515733
+6 40 windows, max time between reads 4.641 peak V 4.473829
+7 40 windows, max time between reads 4.642 peak V 0.0
+8 40 windows, max time between reads 4.643 peak V 1.555029
+9 40 windows, max time between reads 4.642 peak V 0.870193
+10 40 windows, max time between reads 4.665 peak V 6.784489
+11 40 windows, max time between reads 4.643 peak V 4.148263
+12 58 windows, max time between reads 4.643 peak V 2.565013
+13 54 windows, max time between reads 4.642 peak V 2.503105
+14 40 windows, max time between reads 4.642 peak V 1.482391
+15 40 windows, max time between reads 4.642 peak V 2.376286
+16 40 windows, max time between reads 4.642 peak V 0.0
+17 40 windows, max time between reads 4.663 peak V 2.307549
+18 40 windows, max time between reads 4.642 peak V 2.756192
+19 40 windows, max time between reads 4.642 peak V 1.82786
+20 54 windows, max time between reads 4.641 peak V 1.911102
+21 54 windows, max time between reads 4.641 peak V 11.547521
+22 40 windows, max time between reads 4.642 peak V 8.528769
+23 40 windows, max time between reads 4.643 peak V 9.344409
+24 40 windows, max time between reads 4.665 peak V 4.734694
+25 40 windows, max time between reads 4.642 peak V 1.312947
+26 40 windows, max time between reads 4.641 peak V 6.744813
+27 40 windows, max time between reads 4.642 peak V 10.0
+28 40 windows, max time between reads 4.641 peak V 2.966186
+29 40 windows, max time between reads 4.641 peak V 9.082277
+30 54 windows, max time between reads 4.673 peak V 5.0
+31 40 windows, max time between reads 4.643 peak V 10.0
+32 40 windows, max time between reads 4.642 peak V 10.012217
+33 40 windows, max time between reads 4.641 peak V 0.853333
+34 40 windows, max time between reads 4.644 peak V 2.583333
+35 40 windows, max time between reads 4.643 peak V 0.833333
+36 60 windows, max time between reads 4.642 peak V 0.833333
+37 40 windows, max time between reads 4.67 peak V 2.0
+38 40 windows, max time between reads 4.642 peak V 0.16
+39 40 windows, max time between reads 4.642 peak V 5.862
+40 40 windows, max time between reads 4.642 peak V 2.06642
+41 40 windows, max time between reads 4.642 peak V 8.561762
+42 40 windows, max time between reads 4.643 peak V 9.8
+43 40 windows, max time between reads 4.663 peak V 4.555442
+44 39 windows, max time between reads 4.673 peak V 9.95
+45 39 windows, max time between reads 4.642 peak V 2.556047
+46 39 windows, max time between reads 4.642 peak V 4.8
+47 39 windows, max time between reads 4.642 peak V 6.2
+48 39 windows, max time between reads 4.641 peak V 3.1
+49 39 windows, max time between reads 4.642 peak V 9.4
+50 39 windows, max time between reads 4.641 peak V 2.4
+51 39 windows, max time between reads 4.642 peak V 7.2
+52 39 windows, max time between reads 4.641 peak V 2.981703
+53 39 windows, max time between reads 4.641 peak V 9.65
+54 39 windows, max time between reads 4.641 peak V 0.583333
+55 39 windows, max time between reads 4.642 peak V 0.416667
+56 39 windows, max time between reads 4.642 peak V 10.0
+57 39 windows, max time between reads 4.671 peak V 10.0
+58 39 windows, max time between reads 4.642 peak V 10.0
+59 39 windows, max time between reads 4.642 peak V 10.0
+60 56 windows, max time between reads 4.642 peak V 10.0
+61 39 windows, max time between reads 4.642 peak V 10.0
+62 62 windows, max time between reads 4.643 peak V 2.724684
+63 60 windows, max time between reads 4.658 peak V 4.060591
+Bars 33 - 35 170-440 Hz, median dBFS during dip and recovery [-27.57 -18.03] beats with louder recovery 12
+Bars 36 - 40 170-440 Hz, median dBFS during dip and recovery [-23.26 -18.64] beats with louder recovery 19
+Bars 65 - 68 170-440 Hz, median dBFS during dip and recovery [-25.93 -16.83] beats with louder recovery 15
+Bass CVs sampled [-31 -29 -27 -26 -24 -22 -20]
+AIR 16 offset ms -0.146 normalized match 0.245
+AIR 40 offset ms -0.167 normalized match 0.48
+AIR 68 offset ms -0.167 normalized match 0.562
+AIR 80 offset ms -0.167 normalized match 0.261
+TICK 48 hits. Offset ms and normalized match, min/median/max [[1.97916667 0.76560171]
+ [2.         0.88160119]
+ [2.         0.91267123]]

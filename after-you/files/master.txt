@@ -1,0 +1,21 @@
+Kick attacks found, expected 320 320 delta ms min/median/max [-0.2083  0.      0.25  ] correlation min/median [0.7603 0.9162]
+Inspect []
+Continuous stereo file, including sections with no kicks
+Knock rms dBFS -25.1 peak dBFS [ -9.94 -10.45] quietest 250 ms -55.86
+Ask rms dBFS -23.04 peak dBFS [-7.76 -7.39] quietest 250 ms -27.55
+Follow rms dBFS -22.47 peak dBFS [-9.13 -6.7 ] quietest 250 ms -27.8
+Tilt rms dBFS -22.62 peak dBFS [-9.2 -7.4] quietest 250 ms -25.55
+Float rms dBFS -24.56 peak dBFS [-8.7  -9.38] quietest 250 ms -29.73
+Land rms dBFS -22.35 peak dBFS [-6.84 -6.7 ] quietest 250 ms -26.9
+Climb rms dBFS -22.75 peak dBFS [-8.41 -7.27] quietest 250 ms -25.93
+Trade rms dBFS -22.14 peak dBFS [-6.29 -6.55] quietest 250 ms -24.94
+Wait rms dBFS -22.86 peak dBFS [-7.52 -8.  ] quietest 250 ms -27.59
+Ahead rms dBFS -23.16 peak dBFS [-9.06 -8.95] quietest 250 ms -29.83
+Together rms dBFS -22.53 peak dBFS [-7.18 -7.25] quietest 250 ms -28.16
+Wave rms dBFS -24.11 peak dBFS [-7.9  -7.72] quietest 250 ms -64.96
+Untrimmed {'I': -21.7, 'LRA': 2.8, 'Peak': -6.3}
+MixMaster peaks from continuous recording V [4.846525  4.7061133]
+First beat frame 39194 trim frames 38474 final seconds 187.74245833333333 last 300 ms RMS dBFS -141.48
+Gain dB 6.95 ceiling 0.825; attack 3 ms, release 85 ms
+After You.wav {'I': -14.8, 'LRA': 2.8, 'Peak': -1.6} duration 187.74245833333333 peak L/R [-1.67 -1.67] side/mid dB -11.54
+After You.mp3 {'I': -14.8, 'LRA': 2.8, 'Peak': -1.6} duration 187.74245833333333 peak L/R [-1.63 -1.6 ] side/mid dB -11.54

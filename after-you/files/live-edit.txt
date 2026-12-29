@@ -1,0 +1,8 @@
+Short test in Bench.score. Only kick 2 missing in FM Edit.wav. Same instrument and files.
+kick Test bar 1 = | 127 . . . 125 . . . 127 . . . 125 . . . |
+kick Test bar 1 = | 127 . . . . . . . 127 . . . 125 . . . |
+
+34 to 107 Hz RMS, 25 through 116 ms from each beat, dBFS
+Played [-22.81 -22.88 -22.82 -22.88]
+Edited [ -22.81 -107.25  -22.81  -22.88]
+Difference in dB [ 0.000e+00 -8.437e+01  1.000e-02 -0.000e+00]

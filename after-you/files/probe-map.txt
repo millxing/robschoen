@@ -1,0 +1,65 @@
+Rack Probe and input numbers start at 1. Module output indexes start at 0. Levels in V.
+ 0  Probe 1 input 1   Songz  out 26
+ 1  Probe 1 input 2   MixMaster  out 3
+ 2  Probe 1 input 3   MixMaster  out 4
+ 3  Probe 1 input 4   Songz  out 32
+ 4  Probe 1 input 5   kick  out 1
+ 5  Probe 1 input 6   snap  out 1
+ 6  Probe 1 input 7   clap  out 1
+ 7  Probe 1 input 8   tick  out 1
+ 8  Probe 2 input 1   silk  out 0
+ 9  Probe 2 input 2   wood  out 1
+10  Probe 2 input 3   duck  out 1
+11  Probe 2 input 4   moog  out 5
+12  Probe 2 input 5   stereo  out 0
+13  Probe 2 input 6   stereo  out 1
+14  Probe 2 input 7   ping  out 0
+15  Probe 2 input 8   seed  out 1
+16  Probe 3 input 1   suck  out 1
+17  Probe 3 input 2   voice  out 1
+18  Probe 3 input 3   tine  out 1
+19  Probe 3 input 4   sky  out 0
+20  Probe 3 input 5   sky  out 1
+21  Probe 3 input 6   split  out 0
+22  Probe 3 input 7   left  out 0
+23  Probe 3 input 8   glue  out 1
+24  Probe 4 input 1   crush  out 1
+25  Probe 4 input 2   echo  out 1
+26  Probe 4 input 3   bassAmp  out 0
+27  Probe 4 input 4   moog  out 3
+28  Probe 4 input 5   snare  out 1
+29  Probe 4 input 6   moog  out 2
+30  Probe 4 input 7   sub  out 0
+31  Probe 4 input 8   moog  out 4
+32  Probe 5 input 1   bassEnv  out 0
+33  Probe 5 input 2   inflect  out 0
+34  Probe 5 input 3   Songz  out 20
+35  Probe 5 input 4   Songz  out 22
+36  Probe 5 input 5   Songz  out 28
+37  Probe 5 input 6   Songz  out 30
+38  Probe 5 input 7   Songz  out 33
+39  Probe 5 input 8   Songz  out 34
+40  Probe 6 input 1   Songz  out 35
+41  Probe 6 input 2   Songz  out 36
+42  Probe 6 input 3   Songz  out 37
+43  Probe 6 input 4   Songz  out 38
+44  Probe 6 input 5   Songz  out 39
+45  Probe 6 input 6   Songz  out 40
+46  Probe 6 input 7   Songz  out 41
+47  Probe 6 input 8   Songz  out 42
+48  Probe 7 input 1   Songz  out 43
+49  Probe 7 input 2   Songz  out 44
+50  Probe 7 input 3   Songz  out 45
+51  Probe 7 input 4   Songz  out 46
+52  Probe 7 input 5   Songz  out 47
+53  Probe 7 input 6   Songz  out 48
+54  Probe 7 input 7   Songz  out 49
+55  Probe 7 input 8   Songz  out 50
+56  Probe 8 input 1   Songz  out 51
+57  Probe 8 input 2   Songz  out 0
+58  Probe 8 input 3   Songz  out 21
+59  Probe 8 input 4   Songz  out 23
+60  Probe 8 input 5   Songz  out 29
+61  Probe 8 input 6   Songz  out 31
+62  Probe 8 input 7   tide  out 0
+63  Probe 8 input 8   padAmp  out 0
