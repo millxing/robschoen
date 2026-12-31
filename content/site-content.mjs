@@ -830,6 +830,15 @@ const siteContent = {
           "embedTitle": "Live Stream || Phona Vocal Synthesizer Module",
           "headerLinkHref": "https://www.youtube.com/watch?v=2A5YPnYS_m0",
           "headerLinkLabel": "Watch on YouTube"
+        },
+        {
+          "type": "embed",
+          "heading": "Clearer pronunciation in Phona 2.8",
+          "text": "I’ve been working on making Phona’s lyrics easier to understand. [link https://github.com/millxing/Phona/releases/tag/v2.8.0]Version 2.8[/link] improves English pronunciation and gives you more control over lyric timing. You can hear the results in “One Stop More.”",
+          "embedSrc": "https://www.youtube.com/embed/prZISLybHfo",
+          "embedTitle": "One Stop More: Phona 2.8 Demo for VCV Rack",
+          "headerLinkHref": "https://www.youtube.com/watch?v=prZISLybHfo",
+          "headerLinkLabel": "Watch on YouTube"
         }
       ]
     },
