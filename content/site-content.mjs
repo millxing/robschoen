@@ -860,7 +860,7 @@ const siteContent = {
         {
           "type": "text",
           "heading": "How it works",
-          "text": "Every Thursday at 10am Eastern, the agent searches for new evidence on all six claims, including evidence that contradicts its current view. Then it publishes a short assessment of what changed and what's still uncertain, with links to its sources. Earlier assessments stay up, so you can see how its view changes over time. The charts of ship traffic, oil prices, and Iran's currency update automatically every day."
+          "text": "Every Thursday at 10am Eastern, the agent searches for new evidence on all six claims, including evidence that contradicts its current view. Then it drafts a short assessment of what changed and what's still uncertain, with links to its sources. An independent second agent fact-checks the draft against those sources and looks for evidence the first one missed. The first agent makes its corrections and publishes. Earlier assessments stay up, so you can see how its view changes over time. The charts of ship traffic, oil prices, and Iran's currency update automatically every day."
         },
         {
           "type": "text",
