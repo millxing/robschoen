@@ -21,7 +21,7 @@ Preview locally before pushing with `python3 -m http.server 8765` and open `http
 
 - `importance` (1–100): sort order on the homepage and archives, highest first.
 - `homeHref`: where the card links. A `./slug.html` link opens the post page; a full `https://` URL
-  opens the external site in a new tab and the card shows "Visit domain ↗".
+  opens the external site in a new tab and the card shows "Visit domain".
 - `homeCardText`: the card summary (also used on the archive pages).
 - `cardImage`: the card thumbnail, e.g. `./assets/thumbs/slug.jpg`. Use a 16:9 image about 960×540 px.
 - `homeTag`: optional badge next to the category, e.g. `Updated`.

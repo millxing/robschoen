@@ -275,12 +275,6 @@ strong {
   background: rgb(60 0 0 / 30%);
 }
 
-.site-link[target="_blank"] span::after {
-  content: " ↗";
-  font-size: 0.8em;
-  opacity: 0.75;
-}
-
 .site-link[aria-current="page"] {
   background: rgb(60 0 0 / 38%);
   box-shadow: inset 0 0 0 1px rgb(255 255 255 / 55%);
@@ -325,12 +319,6 @@ strong {
   display: inline-flex;
   align-items: center;
   min-height: 44px;
-}
-
-.site-footer a[target="_blank"]::after {
-  content: "↗";
-  margin-left: 0.15em;
-  font-size: 0.8em;
 }
 
 /* ---------- Shared bits ---------- */
@@ -398,11 +386,6 @@ strong {
   text-decoration: none;
   box-shadow: 0 6px 16px rgb(192 29 69 / 25%);
   transition: background-color 160ms ease, transform 160ms ease, box-shadow 160ms ease;
-}
-
-.button[target="_blank"]::after {
-  content: "↗";
-  font-size: 0.95em;
 }
 
 .button:hover {
@@ -736,16 +719,6 @@ strong {
   border-left: 3px solid var(--line-strong);
   border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
   background: var(--surface-tint);
-}
-
-/* External links in prose get a small arrow so readers know they leave the site. */
-.panel a[target="_blank"]:not(.button, .media-link)::after,
-.post-header a[target="_blank"]:not(.button)::after {
-  content: "↗";
-  margin-left: 0.15em;
-  font-size: 0.8em;
-  text-decoration: none;
-  display: inline-block;
 }
 
 .post-nav {

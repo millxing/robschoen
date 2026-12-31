@@ -467,7 +467,7 @@ function renderMediaElement(src, alt, { controls = false, indent = "          " 
 function renderFigure({ src, alt, style, href, caption }) {
   const media = renderMediaElement(src, alt, { indent: href ? "            " : "          " });
   const external = isExternalUrl(href);
-  const badge = external ? `Visit ${escapeHtml(displayDomain(href))} ↗` : "Open →";
+  const badge = external ? `Visit ${escapeHtml(displayDomain(href))}` : "Open →";
   const body = href
     ? `          <a class="media-link" ${renderLinkAttributes(href)}>
 ${media}
@@ -716,7 +716,7 @@ function renderCard(item, { href, text, headingLevel = 2, featured = false }) {
   const category = categoryOf(item);
   const updated = item.homeTag ? ` <span class="tag tag--updated">${escapeHtml(item.homeTag)}</span>` : "";
   const cta = external
-    ? `<span class="card__cta card__cta--external">Visit ${escapeHtml(domain)}<span aria-hidden="true"> ↗</span></span>`
+    ? `<span class="card__cta card__cta--external">Visit ${escapeHtml(domain)}</span>`
     : `<span class="card__cta">Read more<span aria-hidden="true"> →</span></span>`;
   const body = renderMarkup(text).replace(/^        /gm, "            ");
 
