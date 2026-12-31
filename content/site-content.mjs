@@ -848,15 +848,25 @@ const siteContent = {
       "slug": "iran_evidence_monitor",
       "importance": 50,
       "hiddenFromListings": false,
-      "metaDescription": "What evidence supports or challenges six claims drawn from Robert Pape’s work on Iran?",
+      "metaDescription": "An AI agent's weekly review of the evidence for and against six claims drawn from Robert Pape's work on Iran.",
       "cardImage": "./assets/thumbs/iran_evidence_monitor.jpg",
-      "homeCardText": "What evidence supports or challenges six claims drawn from Robert Pape’s work on Iran?",
-      "archiveCardText": "What evidence supports or challenges six claims drawn from Robert Pape’s work on Iran?",
-      "pageIntroText": "I built the Iran Evidence Monitor to track six claims drawn from Robert Pape’s work on Iran. Two of them explain why I wanted to track each claim separately. Can Iran disrupt shipping through the Strait of Hormuz? And if it can, does that give it enough leverage to win lasting political concessions? A drop in ship traffic can help answer the first question. The second takes evidence of an actual concession that holds up over time.\n\nFor each claim, you can read the sources, see what else might explain the observations, and check why the rating changed or stayed the same. The ratings are provisional. They run from −5 for evidence that strongly challenges a claim to +5 for evidence that strongly supports it.\n\n[link https://millxing.github.io/iran-evidence-monitor/]Explore the Iran Evidence Monitor[/link]",
+      "homeCardText": "An AI agent's weekly review of the evidence for and against six claims drawn from Robert Pape's work on Iran.",
+      "archiveCardText": "An AI agent's weekly review of the evidence for and against six claims drawn from Robert Pape's work on Iran.",
+      "pageIntroText": "Political scientist Robert Pape has argued since the 1990s that bombing a country rarely forces its government to give in. The Iran Evidence Monitor follows six claims about Iran drawn from his work. For example, can Iran disrupt shipping through the Strait of Hormuz? And if it can, does that win it lasting political concessions?\n\nI set up an AI agent to keep track of the evidence for and against each claim. It does the research and writes the updates on its own.\n\n[link https://millxing.github.io/iran-evidence-monitor/]Explore the Iran Evidence Monitor[/link]",
       "detailPageEnabled": true,
       "homeHref": "./iran_evidence_monitor.html",
       "archiveHref": "./iran_evidence_monitor.html",
       "blocks": [
+        {
+          "type": "text",
+          "heading": "How it works",
+          "text": "Every Thursday at 10am Eastern, the agent searches for new evidence on all six claims, including evidence that contradicts its current view. Then it publishes a short assessment of what changed and what's still uncertain, with links to its sources. Earlier assessments stay up, so you can see how its view changes over time. The charts of ship traffic, oil prices, and Iran's currency update automatically every day."
+        },
+        {
+          "type": "text",
+          "heading": "What I do",
+          "text": "Not much, most weeks. I don't approve the weekly assessments before they are posted. The one thing the agent can't do alone is change the evidence behind a claim's rating, or the rating itself, which runs from −5 (strongly challenged) to +5 (strongly supported). It proposes those changes and I sign off on them. I'm not an expert on Iran, so treat the ratings as provisional and check the sources for yourself."
+        },
         {
           "type": "embed",
           "heading": "Robert Pape on ending the Iran war",
