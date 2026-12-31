@@ -662,12 +662,12 @@ ${renderMediaElement(item.href, item.label, { controls: true, indent: "         
           </figure>`;
     }
     return `          <figure class="grid-item">
-            <img src="${escapeHtml(item.href)}" alt="${escapeHtml(item.label)}" width="640" height="360" loading="lazy" decoding="async" />
+            <img src="${escapeHtml(item.href)}" alt="${escapeHtml(item.label)}"${block.imageStyle === "rack" ? "" : ' width="640" height="360"'} loading="lazy" decoding="async" />
           </figure>`;
   }).join("\n");
 
   return `      <section class="${sectionClasses(block)}">
-${renderPanelHeader(block.heading, block.headerLinkLabel, block.headerLinkHref)}        <div class="image-grid">
+${renderPanelHeader(block.heading, block.headerLinkLabel, block.headerLinkHref)}        <div class="image-grid${block.imageStyle === "rack" ? " image-grid--rack" : ""}">
 ${items}
         </div>
 ${renderMarkup(block.textAfterImage)}

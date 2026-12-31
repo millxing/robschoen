@@ -758,6 +758,110 @@ const siteContent = {
   "projects": [
     {
       "kind": "projects",
+      "title": "Entangled Particles for VCV Rack",
+      "slug": "entangled_particles",
+      "importance": 96,
+      "hiddenFromListings": false,
+      "metaDescription": "23 free modules for VCV Rack 2, from a sequencer that writes melodies with a memory to one that plays a whole song from a text file.",
+      "shareImage": {
+        "url": "https://entangledparticles.xyz/assets/thumbs/entangled_particles.jpg",
+        "type": "image/jpeg",
+        "width": 960,
+        "height": 540,
+        "alt": "The Hosking and SplineLab modules side by side."
+      },
+      "cardImage": "./assets/thumbs/entangled_particles.jpg",
+      "homeCardText": "23 free modules for VCV Rack 2, from a sequencer that writes melodies with a memory to one that plays a whole song from a text file.",
+      "archiveCardText": "23 free modules for VCV Rack 2, from a sequencer that writes melodies with a memory to one that plays a whole song from a text file.",
+      "pageIntroText": "[link https://github.com/millxing/EntangledParticles]Entangled Particles[/link] is a free, open-source set of 23 modules I built for [link https://vcvrack.com/Rack]VCV Rack 2[/link], a modular synthesizer that runs on your computer. In a modular synth, you make a sound by connecting small modules with cables. One makes a tone, another shapes it, another decides which notes to play. Mine cover melody, song arrangement, modulation, sound and effects.\n\n[center][link https://github.com/millxing/EntangledParticles/releases/latest]Download the latest release[/link][/center]",
+      "detailPageEnabled": true,
+      "homeHref": "./entangled_particles.html",
+      "archiveHref": "./entangled_particles.html",
+      "blocks": [
+        {
+          "type": "image",
+          "heading": "The whole collection",
+          "imageSrc": "./assets/entangled-particles/collection.png",
+          "imageAlt": "All 23 Entangled Particles modules in two rows, with dark panels and green displays.",
+          "imageStyle": "full"
+        },
+        {
+          "type": "text",
+          "heading": "Melodies with a memory",
+          "text": "A random sequencer usually picks each note without regard to the ones before it, so the melody never seems to be going anywhere. Hosking uses ARFIMA, a statistical model in which earlier values keep influencing later ones. One knob sets whether the melody drifts away from its first note or keeps coming back to it. Another sets whether it moves smoothly or zigzags.\n\nHosking plays four tracks at once, and all four can be variations on one theme. You can slow one down and drop it an octave to get a bass line that fits the lead. If you like a melody, write down its settings. They will always give you the same one.",
+          "imageSrc": "./assets/entangled-particles/hosking.png",
+          "imageAlt": "The Hosking panel. A display lists ten settings for each of four tracks, with a knob for each setting on the right.",
+          "imageStyle": "medium-center",
+          "imagePosition": "after"
+        },
+        {
+          "type": "text",
+          "heading": "A song in a text file",
+          "text": "It's easy to make a good loop in VCV Rack and hard to turn it into a song. Songz plays an arrangement from a text file that lists the sections, the drum patterns, the notes and what changes at each bar. Save an edit to the file and Songz picks it up while the music is playing.\n\nI made Songz for AI agents. A tool called RackMCP already lets an agent add modules and connect cables, but it had no way to write a whole arrangement. An agent can write a text file, and I can open that file to see what it did or change it myself.",
+          "imageSrc": "./assets/entangled-particles/songz.png",
+          "imageAlt": "The Songz panel. A timeline shows the sections of a song from intro to outro, above 48 output jacks.",
+          "imageStyle": "full",
+          "imagePosition": "after"
+        },
+        {
+          "type": "image-grid",
+          "heading": "A few others to try",
+          "imageStyle": "rack",
+          "linkItems": [
+            {
+              "label": "SplineLab, an oscillator with a waveform drawn on its display",
+              "href": "./assets/entangled-particles/splinelab.png"
+            },
+            {
+              "label": "Orbitz, showing a random curve that loops",
+              "href": "./assets/entangled-particles/orbitz.png"
+            },
+            {
+              "label": "Bounce, with controls for the speed and start of the ball",
+              "href": "./assets/entangled-particles/bounce.png"
+            },
+            {
+              "label": "Bounce View, showing the path of the ball in its bowl",
+              "href": "./assets/entangled-particles/bounce-view.png"
+            },
+            {
+              "label": "Onde Formantique, with a small waveform display for each of its four formants",
+              "href": "./assets/entangled-particles/onde-formantique.png"
+            },
+            {
+              "label": "Spin, with 16 knobs laid out like the MIDI Fighter Twister",
+              "href": "./assets/entangled-particles/spin.png"
+            },
+            {
+              "label": "Placard, showing a heading and a bulleted list",
+              "href": "./assets/entangled-particles/placard.png"
+            }
+          ],
+          "textAfterImage": "- [b]SplineLab[/b] is an oscillator you draw. Sketch one cycle of a wave, choose where each point should travel, and turn a knob to move it there.\n- [b]Orbitz[/b] makes random modulation that loops without a jump where the end meets the beginning.\n- [b]Bounce[/b] drops a ball into a bowl with no friction and turns its position into a control voltage. The ball never stops. Bounce View lets you watch it.\n- [b]Onde Formantique[/b] makes vowel sounds. One knob sweeps through A, E, I, O and U.\n- [b]Spin[/b] sets up a MIDI Fighter Twister, a hardware controller with 16 knobs, from inside the patch.\n- [b]Placard[/b] puts large text in the patch, for titles and captions in a video.\n\nThe [link https://github.com/millxing/EntangledParticles#the-modules]manual[/link] covers all 23."
+        },
+        {
+          "type": "text",
+          "heading": "Installing it",
+          "text": "Entangled Particles isn't in the VCV Library, so you have to install it by hand. Download the file for your computer, put it in Rack's plugins folder and restart Rack. The [link https://github.com/millxing/EntangledParticles#install]install instructions[/link] say which file and which folder.\n\nThere are versions for Mac, Windows and Linux. I haven't tested the Intel Mac, Windows or Linux versions on those machines. If one doesn't work for you, please [link https://github.com/millxing/EntangledParticles/issues]open an issue[/link]."
+        },
+        {
+          "type": "text",
+          "heading": "About the screws",
+          "text": "The mark on each screw is half of a pair. Screws on opposite corners of a panel always point in opposite directions, because they're entangled."
+        },
+        {
+          "type": "embed",
+          "heading": "Hear it: Public Swimming Hours",
+          "text": "An AI agent wrote this Stereolab-inspired song and built the patch that plays it. Songz runs the arrangement. Two copies of Onde Formantique sing the wordless vocals, SplineLab plays the bass, and Onde Spectrale plays the organ. Eight copies of Spool play the drums and percussion, the only parts that use recorded samples. In all, 25 of the modules in the patch come from this collection.",
+          "embedSrc": "https://www.youtube.com/embed/D01glbHtE00",
+          "embedTitle": "Public Swimming Hours: original song inspired by Stereolab",
+          "headerLinkHref": "https://www.youtube.com/watch?v=D01glbHtE00",
+          "headerLinkLabel": "Watch on YouTube"
+        }
+      ]
+    },
+    {
+      "kind": "projects",
       "title": "No More Secrets",
       "slug": "no_more_secrets",
       "importance": 97,

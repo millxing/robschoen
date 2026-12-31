@@ -940,6 +940,28 @@ strong {
   background: #e9e1e5;
 }
 
+/* Module panels at one shared height, like a row in a rack. */
+.image-grid--rack {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.image-grid--rack .grid-item {
+  max-width: 100%;
+}
+
+.image-grid--rack .grid-item img {
+  width: auto;
+  max-width: 100%;
+  max-height: 330px;
+  border-radius: 4px;
+}
+
+.image-grid--rack .zoom-trigger__badge {
+  display: none;
+}
+
 .table-wrap {
   overflow-x: auto;
 }

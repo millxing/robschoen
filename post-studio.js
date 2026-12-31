@@ -218,7 +218,10 @@ ${String(block.caption || "").trim()}
   }
 
   if (block.type === "image-grid") {
-    return `${buildDirectiveTag("image_grid", blockMetaAttributes(block))}
+    return `${buildDirectiveTag("image_grid", {
+      ...blockMetaAttributes(block),
+      image_style: block.imageStyle === "full" ? "" : block.imageStyle,
+    })}
 ${serializeLinksLines(block)}${block.textAfterImage ? `\n\n[after_image]\n\n${block.textAfterImage}` : ""}
 [/image_grid]`;
   }
