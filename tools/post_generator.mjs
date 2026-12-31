@@ -210,6 +210,7 @@ function normalizeItems(items, kind) {
         hiddenFromListings: Boolean(item.hiddenFromListings),
         metaDescription: String(item.metaDescription || "").trim(),
         ...(item.shareImage ? { shareImage: item.shareImage } : {}),
+        ...(item.background ? { background: String(item.background).trim() } : {}),
         ...(item.homeTag ? { homeTag: String(item.homeTag).trim() } : {}),
         ...(item.cardImage ? { cardImage: String(item.cardImage).trim() } : {}),
         homeCardText: String(item.homeCardText || ""),
@@ -282,7 +283,7 @@ const DEFAULT_SHARE_IMAGE = {
   alt: "Entangled Particles logo in black lettering on white",
 };
 
-function renderHead(pageTitle, metaDescription, shareUrl, shareImage = DEFAULT_SHARE_IMAGE, shareType = "website", noindex = false) {
+function renderHead(pageTitle, metaDescription, shareUrl, shareImage = DEFAULT_SHARE_IMAGE, shareType = "website", noindex = false, background = "") {
   return `  <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -315,7 +316,8 @@ ${noindex ? '    <meta name="robots" content="noindex" />\n' : ""}${shareUrl ? `
       href="https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,400;0,6..12,600;0,6..12,700;1,6..12,400&family=Quicksand:wght@500;600;700&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="./styles.css?v=${ASSET_VERSION}" />
+    <link rel="stylesheet" href="./styles.css?v=${ASSET_VERSION}" />${background === "matrix" ? `
+    <link rel="stylesheet" href="./matrix-rain.css?v=${ASSET_VERSION}" />` : ""}
   </head>`;
 }
 
@@ -389,7 +391,13 @@ function renderFooter({ showArchive = true } = {}) {
     </footer>`;
 }
 
-function renderBackgroundScripts() {
+// Posts use the floating squares unless they set "background": "matrix".
+function renderBackgroundScripts(background = "") {
+  if (background === "matrix") {
+    return `    <script src="./matrix-rain.js?v=${ASSET_VERSION}"></script>
+    <script src="./site.js?v=${ASSET_VERSION}" defer></script>`;
+  }
+
   return `    <script>
       window.floatingBackgroundConfig = {
         density: 18, shape: "square", size: { min: 100, max: 260 }, speed: { min: 30, max: 65 },
@@ -399,19 +407,18 @@ function renderBackgroundScripts() {
     <script src="./site.js?v=${ASSET_VERSION}" defer></script>`;
 }
 
-function renderPage({ title, description, shareUrl, shareImage, shareType, bodyClass, main, footer, current = "", noindex = false }) {
+function renderPage({ title, description, shareUrl, shareImage, shareType, bodyClass, main, footer, current = "", noindex = false, background = "" }) {
   return `<!DOCTYPE html>
 <html lang="en">
-${renderHead(title, description, shareUrl, shareImage, shareType, noindex)}
-  <body class="${bodyClass}">
+${renderHead(title, description, shareUrl, shareImage, shareType, noindex, background)}
+  <body class="${bodyClass}${background === "matrix" ? " page-matrix" : ""}">
     <a class="skip-link" href="#main">Skip to content</a>
-    <div class="floating-squares" aria-hidden="true"></div>
-    <div class="site-shell">
+${background === "matrix" ? "" : '    <div class="floating-squares" aria-hidden="true"></div>\n'}    <div class="site-shell">
 ${renderHeader(current)}
 ${main}
 ${footer ?? renderFooter()}
     </div>
-${renderBackgroundScripts()}
+${renderBackgroundScripts(background)}
   </body>
 </html>
 `;
@@ -847,6 +854,7 @@ ${renderPostNav(item, sequence)}
     shareType: "article",
     bodyClass: `page-post page-post--${item.kind === "writing" ? "interest" : "project"}`,
     noindex: isExternalUrl(item.homeHref),
+    background: item.background,
     main,
   });
 }

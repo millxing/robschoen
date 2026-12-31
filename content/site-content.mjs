@@ -758,6 +758,38 @@ const siteContent = {
   "projects": [
     {
       "kind": "projects",
+      "title": "No More Secrets",
+      "slug": "no_more_secrets",
+      "importance": 97,
+      "background": "matrix",
+      "hiddenFromListings": false,
+      "metaDescription": "Daily briefings on what AI and quantum computing could mean for the encryption that banks and hospitals rely on.",
+      "cardImage": "./assets/thumbs/no_more_secrets.jpg",
+      "homeCardText": "Daily briefings on what AI and quantum computing could mean for the encryption that banks and hospitals rely on.",
+      "archiveCardText": "Daily briefings on what AI and quantum computing could mean for the encryption that banks and hospitals rely on.",
+      "pageIntroText": "Could AI uncover a weakness in the encryption that banks, hospitals, and other essential services rely on? Each briefing weighs what the latest evidence changes, how soon it could matter, and what remains uncertain.\n\n[link https://millxing.github.io/encrypt/]Read the daily briefings[/link]\n\nFor background, start with [link https://millxing.github.io/encrypt/encryption-primer.html]Encryption before and after quantum computers[/link]. It follows a visit to your bank’s website, from the moment your browser checks the bank’s identity to the moment you can safely send your account details.",
+      "detailPageEnabled": true,
+      "homeHref": "./no_more_secrets.html",
+      "archiveHref": "./no_more_secrets.html",
+      "blocks": [
+        {
+          "type": "text",
+          "text": "The day before Thanksgiving, computer scientist Scott Aaronson [link https://scottaaronson.blog/?p=10379]wrote on his blog[/link] that he was \"virtually certain, from multiple reliable sources, that the AI labs are now sitting on one or more bombshells.\" He was talking about breaking encryption. He didn't know the details, and said he didn't want to spread unverified rumors. Rumors spread anyway, including one that AI had cracked the RSA encryption that much of the internet has relied on for decades.\n\nI didn't know much about cryptography, but this really alarmed me. And I couldn't tell if I was worrying too much or worrying too little. On November 30 I asked an AI agent to follow the story for me every day and explain it in plain English. The first briefing was useful enough that I turned it into [link https://millxing.github.io/encrypt/]a website[/link] and shared it with some friends. It included a couple of useful primers about the threat to encryption from quantum computing.\n\nEach daily briefing looks at what changed since the last one, and assesses whether that makes the outlook more worrying, more reassuring, or about the same."
+        },
+        {
+          "type": "text",
+          "heading": "How it works",
+          "text": "Every morning at 9am EST, an AI agent goes through new research papers, government advisories, security news, and what cryptographers are saying, then writes a draft. An independent second agent fact-checks the draft against the original sources and looks for anything important that's missing. The first agent verifies those suggestions, makes its corrections, and publishes."
+        },
+        {
+          "type": "text",
+          "heading": "What I do",
+          "text": "Not much, most days. I sometimes suggest a source, an article, or a slight change in direction. Otherwise, this process runs on its own. I don't approve the briefings before they are posted. Each one links to its sources so you can check for yourself."
+        }
+      ]
+    },
+    {
+      "kind": "projects",
       "title": "Phona",
       "slug": "phona",
       "importance": 95,

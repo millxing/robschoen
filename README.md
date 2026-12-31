@@ -25,6 +25,8 @@ Preview locally before pushing with `python3 -m http.server 8765` and open `http
 - `homeCardText`: the card summary (also used on the archive pages).
 - `cardImage`: the card thumbnail, e.g. `./assets/thumbs/slug.jpg`. Use a 16:9 image about 960×540 px.
 - `homeTag`: optional badge next to the category, e.g. `Updated`.
+- `background`: optional. Set to `matrix` for the falling-glyph background and dark panels
+  (`matrix-rain.js` and `matrix-rain.css`). Leave it out for the usual floating squares.
 - `hiddenFromListings`: keeps the post page but removes it from the homepage, archives and previous/next links.
 - `pageIntroText`: the opening text in the post's title card. If empty, a leading plain-text block is used.
 

@@ -1,0 +1,96 @@
+/* Matrix theme for a single post: falling glyphs behind dark reading panels.
+   Loaded after styles.css, only on posts that set "background": "matrix".
+   Colors follow the No More Secrets briefing site. */
+
+:root {
+  color-scheme: dark;
+}
+
+html {
+  background: #000;
+}
+
+.page-matrix {
+  --surface: rgb(0 10 4 / 88%);
+  --surface-tint: rgb(0 26 11 / 88%);
+  --ink: #d5e6d8;
+  --ink-soft: #d5e6d8;
+  --muted: #a3bfaa;
+  --line: rgb(0 255 102 / 22%);
+  --line-strong: rgb(0 255 102 / 32%);
+  --accent: #5cff8f;
+  --accent-strong: #c8ffd8;
+  --accent-wash: #00240f;
+  --project-bg: #00331a;
+  --project-ink: #7dffa6;
+  --interest-bg: #00331a;
+  --interest-ink: #7dffa6;
+  --shadow-sm: none;
+  --shadow: 0 0 40px rgb(0 255 102 / 8%);
+  --focus: 0 0 0 3px #000, 0 0 0 5px #5cff8f;
+  background: none;
+}
+
+.page-matrix h1,
+.page-matrix h2,
+.page-matrix h3 {
+  color: #7dffa6;
+}
+
+.page-matrix code {
+  background: #00240f;
+}
+
+/* These sit directly on the rain, so they need their own backing. */
+.page-matrix .breadcrumb a,
+.page-matrix .site-footer {
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  background: var(--surface);
+}
+
+.page-matrix .breadcrumb a {
+  padding-inline: 14px;
+}
+
+.page-matrix .site-footer {
+  margin-bottom: 20px;
+  padding: 12px 20px;
+}
+
+.page-matrix .skip-link {
+  background: #000;
+}
+
+/* The canvas and button that matrix-rain.js adds. */
+#matrix-rain {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: -1;
+  width: 100vw;
+  height: 100vh;
+  height: 100lvh;
+  pointer-events: none;
+}
+
+#matrix-toggle {
+  position: fixed;
+  right: 12px;
+  bottom: 12px;
+  z-index: 2;
+  padding: 5px 10px;
+  border: 1px solid rgb(0 255 102 / 40%);
+  border-radius: 4px;
+  background: #000a04;
+  color: #5cff8f;
+  font: 0.8rem/1.2 ui-monospace, Menlo, monospace;
+  cursor: pointer;
+}
+
+@media print {
+  #matrix-rain,
+  #matrix-toggle {
+    display: none;
+  }
+}
