@@ -43,7 +43,6 @@
   --focus: 0 0 0 3px #fff, 0 0 0 5px var(--accent);
 
   --wide: 1280px;
-  --narrow: 780px;
   --gutter: clamp(16px, 4vw, 28px);
 }
 
@@ -185,13 +184,9 @@ strong {
 .site-main {
   flex: 1;
   width: 100%;
-  max-width: var(--narrow);
+  max-width: var(--wide);
   margin: 0 auto;
   padding: 28px 0 48px;
-}
-
-.site-main--wide {
-  max-width: var(--wide);
 }
 
 /* ---------- Header ---------- */
@@ -637,6 +632,11 @@ strong {
 
 .panel > * + * {
   margin-top: 1em;
+}
+
+/* Keep prose readable while images, tables and embeds use the full panel. */
+.post .panel > :is(p:not([class]), .lead, .subtitle-list, ul:not([class])) {
+  max-width: 88ch;
 }
 
 .panel-header {
