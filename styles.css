@@ -42,7 +42,7 @@
   --shadow-lift: 0 2px 4px rgb(24 32 47 / 6%), 0 14px 32px rgb(120 30 60 / 12%);
   --focus: 0 0 0 3px #fff, 0 0 0 5px var(--accent);
 
-  --wide: 1040px;
+  --wide: 1280px;
   --narrow: 780px;
   --gutter: clamp(16px, 4vw, 28px);
 }
